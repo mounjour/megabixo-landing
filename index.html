@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
@@ -88,23 +88,15 @@
     .container {
       position: relative;
       z-index: 2;
-      display: flex;
       width: 100%;
-      max-width: 870px;
+      max-width: 370px;
     }
-    .card2{
-      overflow: hidden;
-      padding: 0;
-      gap: 0;
-    }
-    .card{
-      padding: 30px 22px 26px;
-    }
-    .card, .card2 {
+
+    .card {
       background: linear-gradient(155deg, rgba(255,255,255,0.055) 0%, rgba(255,255,255,0.018) 100%);
       border: 1px solid rgba(201,151,44,0.28);
       border-radius: 22px;
-      width: 50%;
+      padding: 30px 22px 26px;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -116,9 +108,7 @@
         0 28px 64px rgba(0,0,0,0.75),
         inset 0 1px 0 rgba(255,255,255,0.07);
     }
-    .card2 img{
-      width: 100%;
-    }
+
     /* ── LOGO SVG ── */
     .logo-svg {
       width: 148px;
@@ -234,25 +224,6 @@
       font-size: 0.63rem; color: rgba(255,255,255,0.16);
       text-align: center; letter-spacing: 1px;
     }
-    @media screen and (max-width: 762px) {
-      .container{
-        display: flex;
-        flex-direction: column;
-      }
-      .card2{
-        order: 1;
-        margin-bottom: 5px;
-      }
-      .card{
-        order: 2;
-      } 
-      .card, .card2{
-        width: 100%;
-      }
-      body{
-        overflow: auto;
-      }
-    }
   </style>
 </head>
 <body>
@@ -277,6 +248,8 @@
     <div class="brand-name">MEGABIXO</div>
     <div class="brand-sub">Plataforma Oficial</div>
 
+    <div class="gold-line"></div>
+
     <!-- Features -->
     <div class="features">
       <div class="feat"><span class="feat-icon">📈</span><span>Melhores cotações do mercado</span></div>
@@ -299,9 +272,6 @@
     <a href="https://app.mega-bixo.com/?p=Af2Z2E6z" class="btn-reg">CADASTRE-SE</a>
 
     <p class="legal">+18 &nbsp;·&nbsp; Jogue com responsabilidade</p>
-  </div>
-  <div class="card2">
-    <img src="image.jpeg"/>
   </div>
 </div>
 
